@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="인도양의 진주, 스리랑카를 만나보세요. 아름다운 자연과 문화유산, 맞춤형 여행 패키지를 확인하세요.">
+  <meta name="theme-color" content="#075b4b">
+  <title>Sri Lanka Travel | 인도양의 진주, 스리랑카!</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Noto+Sans+Tagalog:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span data-i18n="topline">스리랑카 현지 여행 문의 · Ajith</span>
+      <div class="language-switch" role="group" aria-label="Language selector">
+        <button class="lang-btn active" data-lang="ko" aria-pressed="true">한국어 🇰🇷</button>
+        <button class="lang-btn" data-lang="si" aria-pressed="false">සිංහල 🇱🇰</button>
+        <button class="lang-btn" data-lang="tl" aria-pressed="false">Filipino 🇵🇭</button>
+        <button class="lang-btn" data-lang="en" aria-pressed="false">English 🇬🇧</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Sri Lanka Travel home">
+        <span class="brand-mark">✦</span>
+        <span><strong>Sri Lanka</strong><small>TRAVEL EXPERIENCE</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#destinations" data-i18n="navDest">여행지</a>
+        <a href="#nature" data-i18n="navNature">자연과 야생동물</a>
+        <a href="#packages" data-i18n="navPackages">여행 패키지</a>
+        <a href="#conditions" data-i18n="navConditions">이용 안내</a>
+        <a href="#about" data-i18n="navAbout">소개</a>
+        <a href="#contact" data-i18n="navContact">문의하기</a>
+      </nav>
+      <a class="nav-cta" href="#booking" data-i18n="navBook">예약 문의</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <span class="eyebrow" data-i18n="heroEyebrow">DISCOVER THE ISLAND PARADISE</span>
+        <h1 data-i18n="heroTitle">인도양의 진주,<br>스리랑카에 오신 것을 환영합니다!</h1>
+        <p data-i18n="heroText">아름다운 자연, 신비로운 역사, 따뜻한 사람들. 스리랑카에서 특별한 여행을 경험하세요.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#destinations" data-i18n="exploreDest">여행지 둘러보기</a>
+          <a class="btn btn-glass" href="#packages" data-i18n="explorePackages">여행 패키지 보기</a>
+        </div>
+        <div class="hero-note"><span>☀</span> <span data-i18n="heroNote">한 번의 여행, 오래도록 기억될 순간</span></div>
+      </div>
+      <div class="hero-bottom container">
+        <span>06°55′N 79°51′E</span><span data-i18n="heroLocation">스리랑카 · 인도양</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="container intro-grid">
+        <div><strong>2,500+</strong><span data-i18n="heritage">년의 역사와 문화</span></div>
+        <div><strong>1,300 km</strong><span data-i18n="coastline">아름다운 해안선</span></div>
+        <div><strong>4 Seasons</strong><span data-i18n="experiences">자연이 선사하는 다양한 경험</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="destEyebrow">EXPLORE SRI LANKA</span>
+          <h2 data-i18n="destTitle">꼭 방문해야 할 아름다운 여행지</h2>
+          <p data-i18n="destIntro">고대 왕국부터 푸른 해변까지, 스리랑카의 다채로운 매력을 만나보세요.</p>
+        </div>
+        <div class="destination-grid" id="destinationGrid"></div>
+      </div>
+    </section>
+
+    <section class="nature-section" id="nature">
+      <div class="container nature-layout">
+        <div class="nature-copy">
+          <span class="eyebrow light" data-i18n="natureEyebrow">WILD & WONDERFUL</span>
+          <h2 data-i18n="natureTitle">스리랑카의 아름다운 자연과 야생동물</h2>
+          <p data-i18n="natureText">열대우림과 폭포, 야생 코끼리와 다채로운 새들까지. 자연을 존중하며 특별한 순간을 경험해 보세요.</p>
+          <div class="nature-tags">
+            <span data-i18n="wild1">🐘 코끼리</span><span data-i18n="wild2">🐆 표범</span><span data-i18n="wild3">🦚 공작</span><span data-i18n="wild4">🐢 바다거북</span><span data-i18n="wild5">🌿 열대우림</span><span data-i18n="wild6">💧 폭포</span>
+          </div>
+          <p class="eco-note" data-i18n="ecoNote">야생동물에게 먹이를 주거나 만지지 말고, 안전한 거리를 유지해 주세요.</p>
+        </div>
+        <div class="nature-photo">
+          <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?auto=format&fit=crop&w=1100&q=85" alt="Sri Lankan elephant in a natural habitat" loading="lazy">
+          <div class="photo-caption"><strong data-i18n="natureCaption">야생의 아름다움</strong><span data-i18n="natureCaptionSub">자연 그대로를 존중하는 여행</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages-section" id="packages">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="packageEyebrow">CHOOSE YOUR JOURNEY</span>
+          <h2 data-i18n="packageTitle">나에게 맞는 스리랑카 여행</h2>
+          <p data-i18n="packageIntro">모든 요금은 1인 기준이며, 국제선 항공권은 포함되지 않습니다.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card">
+            <div class="package-image p3"><span data-i18n="package01">PACKAGE 01</span></div>
+            <div class="package-body">
+              <h3 data-i18n="threeDays">3일 스리랑카 여행</h3><p class="duration" data-i18n="threeDuration">3일 / 2박</p>
+              <div class="price"><strong>$140</strong><span data-i18n="perPerson">/ 1인</span></div>
+              <ul class="included"><li data-i18n="incStay">숙박</li><li data-i18n="incMeals">식사</li><li data-i18n="incTransport">현지 교통</li><li data-i18n="incSightseeing">관광 관련 비용</li></ul>
+              <button class="btn btn-outline package-book" data-package="3" data-i18n="bookNow">지금 예약하기</button>
+            </div>
+          </article>
+          <article class="package-card featured">
+            <div class="popular-badge" data-i18n="popular">인기 상품</div>
+            <div class="package-image p5"><span data-i18n="package02">PACKAGE 02</span></div>
+            <div class="package-body">
+              <h3 data-i18n="fiveDays">5일 스리랑카 여행</h3><p class="duration" data-i18n="fiveDuration">5일 / 4박</p>
+              <div class="price"><strong>$160</strong><span data-i18n="perPerson">/ 1인</span></div>
+              <ul class="included"><li data-i18n="incStay">숙박</li><li data-i18n="incMeals">식사</li><li data-i18n="incTransport">현지 교통</li><li data-i18n="incSightseeing">관광 관련 비용</li></ul>
+              <button class="btn btn-primary package-book" data-package="5" data-i18n="bookNow">지금 예약하기</button>
+            </div>
+          </article>
+          <article class="package-card">
+            <div class="package-image p7"><span data-i18n="package03">PACKAGE 03</span></div>
+            <div class="package-body">
+              <h3 data-i18n="sevenDays">7일 스리랑카 여행</h3><p class="duration" data-i18n="sevenDuration">7일 / 6박</p>
+              <div class="price"><strong>$180</strong><span data-i18n="perPerson">/ 1인</span></div>
+              <ul class="included"><li data-i18n="incStay">숙박</li><li data-i18n="incMeals">식사</li><li data-i18n="incTransport">현지 교통</li><li data-i18n="incSightseeing">관광 관련 비용</li></ul>
+              <button class="btn btn-outline package-book" data-package="7" data-i18n="bookNow">지금 예약하기</button>
+            </div>
+          </article>
+        </div>
+        <p class="package-footnote" data-i18n="packageFootnote">※ 항공권은 여행객이 직접 예약 및 구매해야 합니다. 패키지 포함 사항과 이용 조건을 예약 전에 확인해 주세요.</p>
+      </div>
+    </section>
+
+    <section class="conditions-section" id="conditions">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow light" data-i18n="conditionEyebrow">PLEASE READ BEFORE BOOKING</span>
+          <h2 data-i18n="conditionTitle">여행 예약 및 이용 안내</h2>
+          <p data-i18n="conditionIntro">즐겁고 원활한 여행을 위해 아래 내용을 꼭 확인해 주세요.</p>
+        </div>
+        <div class="condition-list" id="conditionList"></div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="container booking-layout">
+        <div class="booking-copy">
+          <span class="eyebrow" data-i18n="bookingEyebrow">LET'S PLAN YOUR TRIP</span>
+          <h2 data-i18n="bookingTitle">스리랑카 여행을 시작해 보세요</h2>
+          <p data-i18n="bookingText">아래 양식을 작성해 문의해 주세요. 담당자가 여행 일정과 항공편 정보를 확인한 후 연락드립니다.</p>
+          <div class="booking-help">
+            <span class="help-icon">✉</span>
+            <div><strong data-i18n="bookingHelpTitle">예약 문의 안내</strong><p data-i18n="bookingHelpText">양식 제출은 예약 확정이 아닙니다. 여행사 확인 후 최종 안내를 드립니다.</p></div>
+          </div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="form-grid">
+            <label><span data-i18n="fullName">성명 *</span><input name="name" required autocomplete="name" data-placeholder="namePlaceholder" placeholder="이름을 입력하세요"></label>
+            <label><span data-i18n="nationality">국적 *</span><input name="nationality" required data-placeholder="nationalityPlaceholder" placeholder="예: 대한민국"></label>
+            <label><span data-i18n="email">이메일 *</span><input type="email" name="email" required autocomplete="email" placeholder="name@example.com"></label>
+            <label><span data-i18n="whatsapp">WhatsApp 번호 *</span><input name="phone" required autocomplete="tel" placeholder="+82 10 0000 0000"></label>
+            <label><span data-i18n="travelers">여행 인원 *</span><input type="number" name="travelers" id="travelers" min="1" max="30" value="1" required></label>
+            <label><span data-i18n="selectPackage">여행 패키지 *</span><select name="package" id="packageSelect" required><option value="3">3 Days — $140 / person</option><option value="5">5 Days — $160 / person</option><option value="7">7 Days — $180 / person</option></select></label>
+            <label><span data-i18n="arrivalDate">도착 예정일 *</span><input type="date" name="date" required></label>
+            <label><span data-i18n="arrivalTime">도착 예정 시간 *</span><input type="time" name="time" required></label>
+            <label class="full"><span data-i18n="flightNumber">항공편명</span><input name="flight" data-placeholder="flightPlaceholder" placeholder="예: KE473"></label>
+            <label class="full"><span data-i18n="specialRequests">요청 사항</span><textarea name="requests" rows="3" data-placeholder="requestsPlaceholder" placeholder="추가로 알려주실 내용을 적어주세요."></textarea></label>
+          </div>
+          <div class="total-box"><span data-i18n="estimatedTotal">예상 패키지 합계</span><strong id="totalPrice">$140</strong><small data-i18n="totalNote">USD · 인원수에 따라 자동 계산</small></div>
+          <label class="agree"><input type="checkbox" name="agree" required><span data-i18n="agreeText">여행 이용 조건을 읽고 동의합니다. *</span></label>
+          <button class="btn btn-primary submit-btn" type="submit" data-i18n="submitBooking">여행 예약 문의하기</button>
+          <p class="form-disclaimer" data-i18n="formDisclaimer">제출 후 WhatsApp으로 문의 내용이 전달됩니다. 예약은 여행사의 확인을 거쳐야 확정됩니다.</p>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-layout">
+        <div class="about-image"><img src="https://images.unsplash.com/photo-1588598198321-9735fd5f6c3b?auto=format&fit=crop&w=1100&q=85" alt="Sri Lankan tea country landscape" loading="lazy"></div>
+        <div class="about-copy">
+          <span class="eyebrow" data-i18n="aboutEyebrow">A JOURNEY TO REMEMBER</span>
+          <h2 data-i18n="aboutTitle">스리랑카와 함께하는 특별한 여행</h2>
+          <p data-i18n="aboutText">스리랑카의 풍부한 문화와 역사 유적, 아름다운 해변, 야생동물, 열대우림, 차밭과 폭포를 만나보세요. 현지의 맛있는 음식과 따뜻한 환대도 여행의 특별한 추억이 됩니다.</p>
+          <a class="text-link" href="#contact" data-i18n="contactUs">여행 상담하기 →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-layout">
+        <div>
+          <span class="eyebrow light" data-i18n="contactEyebrow">WE'RE HERE TO HELP</span>
+          <h2 data-i18n="contactTitle">여행에 대해 궁금한 점이 있으신가요?</h2>
+          <p data-i18n="contactText">여행 날짜와 항공편 도착·출발 시간을 사전에 알려주시면 상담을 도와드리겠습니다.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-row"><span>👤</span><div><small data-i18n="contactPerson">담당자</small><strong>Ajith</strong></div></div>
+          <div class="contact-row"><span>✆</span><div><small>WhatsApp</small><strong>+00821046661029</strong></div></div>
+          <div class="contact-row"><span>✉</span><div><small>Email</small><strong>ajithkandy1@gmail.com</strong></div></div>
+          <a class="btn btn-whatsapp" id="contactWhatsApp" href="https://wa.me/821046661029" target="_blank" rel="noopener">WhatsApp으로 문의하기</a>
+          <a class="email-link" href="mailto:ajithkandy1@gmail.com">이메일 보내기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">✦</span><span><strong>Sri Lanka</strong><small>TRAVEL EXPERIENCE</small></span></a><p data-i18n="footerSlogan">인도양의 진주, 스리랑카!</p></div>
+      <div><h4 data-i18n="footerExplore">둘러보기</h4><a href="#destinations" data-i18n="navDest">여행지</a><a href="#nature" data-i18n="navNature">자연과 야생동물</a><a href="#packages" data-i18n="navPackages">여행 패키지</a></div>
+      <div><h4 data-i18n="footerInfo">여행 정보</h4><a href="#conditions" data-i18n="navConditions">이용 안내</a><a href="#booking" data-i18n="navBook">예약 문의</a><a href="#about" data-i18n="navAbout">소개</a></div>
+      <div><h4 data-i18n="footerContact">연락처</h4><span>Ajith</span><span>+00821046661029</span><span>ajithkandy1@gmail.com</span></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Sri Lanka Travel. <span data-i18n="rights">All rights reserved.</span></span><span data-i18n="footerPearl">인도양의 진주, 스리랑카!</span></div>
+  </footer>
+  <a class="floating-whatsapp" href="https://wa.me/821046661029" target="_blank" rel="noopener" aria-label="Contact on WhatsApp">✆</a>
+</body>
+</html>
